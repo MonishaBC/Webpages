@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 40px;
+        }
+        nav{
+           
+            height: 75px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: gold;
+
+        }
+        #menublock,#logoblock{
+            height: 100px;
+            width: 400px;
+            display: flex; 
+            
+            justify-content: space-evenly;
+            align-items: center;
+            mix-blend-mode: multiply;
+
+
+        }
+        #menublock{
+            width: 600px;
+        }
+      
+        #menublock >a{
+            text-decoration: none;
+            color: black;
+        }
+        #logoblock img{
+            height: 140px;
+        }
+        #photoblock{
+            height: 85vh;
+            background-color: lightgray;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+
+        #left,#right{
+            display: flex;
+            justify-content: space-evenly;
+            align-items: centre;
+            height: 500px;
+            width: 500px;
+            background-color: white;
+            border-radius: 30px;
+            box-shadow: 0px 0px 12px rgba(0,0,0,0%);
+        }
+        #photoblock img{
+            height:400px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div id="logoblock"><img src="https://tse4.mm.bing.net/th/id/OIP.Y1vX5HBgAvXRxb1zWTjhXwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3" alt=""></div>
+        <div id="menublock"> 
+        <a href=""> Home</a>
+        <a href="">About</a>
+        <a href="">Contact</a>
+        <a href="">Profile</a>
+        </div>
+    </nav>
+    <br> 
+    <div id="photoblock">
+        <div id="left">
+            
+            <img src="https://tse1.mm.bing.net/th/id/OIP.azj6r_AkjS8UVX7yJrN2hAHaIM?pid=ImgDet&w=187&h=206&c=7&dpr=1.3&o=7&rm=3" alt="" height="200px" width="400">
+        </div>
+        <div id="right">
+            <img src="https://m.media-amazon.com/images/I/71pGbe01SQL._AC_SL1500_.jpg" alt="" height=" 20">
+        </div>
+    </div>
+</body>
+</html>

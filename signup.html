@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signup form</title>
+    <style>
+
+       /* Simple selectors */
+        *{
+            background-color: antiquewhite;
+        }
+        #name{
+            background-color: rgb(213, 125, 125);
+        }
+        .name{
+            background-color: aquamarine;
+        }
+        label{
+            color: rgb(82, 17, 143);
+        }
+        button,a{
+            color: brown;
+            background-color: black;
+        }
+        /* Combinator selector */
+        fieldset legend{
+            background-color: grey;
+        }
+        fieldset input[type="radio"]{
+            accent-color: aquamarine;
+        }
+
+       
+    </style>
+</head>
+<body>
+    <form action="">
+        <fieldset>
+            <legend>
+                Signup
+            </legend>
+            <label for="name">Firstname</label>
+            <input type="text" id="name" class="name">
+            <br>
+            <br>
+            <label for="naam">Lastname</label>
+            <input type="text" id="last" class="name">
+            <br>
+            <br>
+            <label for="phone">Ph no</label>3
+            <input type="tel" id="phone">
+            <br>
+            <br>
+            <label for="gmail">gmail</label>
+            <input type="gmail" id="gmail">
+            <br>
+            <br>
+            <label for="password" >Password</label>
+            <input type="password" id="password" required>
+            <br><br>
+            <label for="otp">OTP</label>
+            <input type="number" maxlength="6">
+            <br>
+            <br>
+            <label for="reslink">Resume link</label>
+            <input type="url" id="reslink">
+            <br>
+            <br>
+            <label for="date">Todays date</label>
+            <input type="date" id="date">
+            <br>
+            <br>
+            <label for="color">Choose one color</label>
+            <input type="color" id="color">
+            <br>
+            <br>
+            <label for="file">Drop your file</label>
+            <input type="file" id="dile">
+            <br>
+            <br>
+            <label for="">Select your skills:</label>
+            Java <input type="Checkbox" name="skills">
+            Python <input type="Checkbox" name="skills">
+            C <input type="Checkbox" name="skills">
+            Cpp  <input type="Checkbox" name="skills">
+            <br>
+            <br>
+            <label for="rating">Rate your proficiency</label>
+            <input type="range" id="rating">
+            <br>
+            <br>
+            <label for=" " required >Gender</label>
+            <br>
+            Male <input type="radio" name="gender" value="Male">
+            Female <input type="radio" name="gender" value="Female">
+            <br>
+            <br>
+            <select name=" country" id=" "> 
+                
+                <option value="1">India</option>
+                <option value="2">Japan</option>
+                <option value="" selected>country</option>
+                <option value="3">Pak</option>
+            </select>
+            <br>
+            <br>
+            <label for="about ">Write about you</label><br>
+            <textarea name="about" id="about">  </textarea>
+            <br><br>
+            <center><button>Signup</button></center>
+            <center><label for="" >Already have an account..</label>
+            <a href="http://127.0.0.1:5500/login.html">login here</a></center>
+
+
+
+        </fieldset>
+    </form>
+</body>
+</html>

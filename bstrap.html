@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        <button type="button" class="btn">Base class</button>
+    </style>
+  </head>
+  <body>
+    <h1>Hello, world!</h1>
+    <button type="button" class="btn btn-primary">Primary</button>
+<button type="button" class="btn btn-secondary">Secondary</button>
+<button type="button" class="btn btn-success">Success</button>
+<button type="button" class="btn btn-danger">Danger</button>
+<button type="button" class="btn btn-warning">Warning</button>
+<button type="button" class="btn btn-info">Info</button>
+<button type="button" class="btn btn-light">Light</button>
+<button type="button" class="btn btn-dark">Dark</button>
+
+<button type="button" class="btn btn-link">Link</button>
+
+<div class="accordion accordion-flush" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Accordion Item #1
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the first item’s accordion body.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Accordion Item #2
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the second item’s accordion body. Let’s imagine this being filled with some actual content.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Accordion Item #3
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Placeholder content for this accordion, which is intended to demonstrate the <code>.accordion-flush</code> class. This is the third item’s accordion body. Nothing more exciting happening here in terms of content, but just filling up the space to make it look, at least at first glance, a bit more representative of how this would look in a real-world application.</div>
+    </div>
+  </div>
+</div>
+
+<div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="https://th.bing.com/th/id/OIP.JEgoEd1S2k5-VSJ91CfmFwHaHa?w=189&h=189&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3 "  alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://th.bing.com/th/id/OIP.NgDx9DH1q4d6PGSSvPq8cQHaHa?w=220&h=196&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" width="300px" height="300px" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="https://th.bing.com/th/id/OIP.5gu9YW8mBq2CHap9TRm3owHaJQ?w=130&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3 " width="300px" height="300px"  alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Launch demo modal
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        ...
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<nav aria-label="Page navigation example">
+  <ul class="pagination">
+    <li class="page-item"><a class="page-link" href="#">Previous</a></li>
+    <li class="page-item"><a class="page-link" href="#">1</a></li>
+    <li class="page-item"><a class="page-link" href="#">2</a></li>
+    <li class="page-item"><a class="page-link" href="#">3</a></li>
+    <li class="page-item"><a class="page-link" href="#">Next</a></li>
+  </ul>
+</nav>
+
+<nav id="navbar-example2" class="navbar bg-body-tertiary px-3 mb-3">
+  <a class="navbar-brand" href="#">Navbar</a>
+  <ul class="nav nav-pills">
+    <li class="nav-item">
+      <a class="nav-link" href="#scrollspyHeading1">First</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link" href="#scrollspyHeading2">Second</a>
+    </li>
+    <li class="nav-item dropdown">
+      <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-expanded="false">Dropdown</a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#scrollspyHeading3">Third</a></li>
+        <li><a class="dropdown-item" href="#scrollspyHeading4">Fourth</a></li>
+        <li><hr class="dropdown-divider"></li>
+        <li><a class="dropdown-item" href="#scrollspyHeading5">Fifth</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+<div data-bs-spy="scroll" data-bs-target="#navbar-example2" data-bs-root-margin="0px 0px -40%" data-bs-smooth-scroll="true" class="scrollspy-example bg-body-tertiary p-3 rounded-2" tabindex="0">
+  <h4 id="scrollspyHeading1">First heading</h4>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ut sint maxime consequatur ex porro ab corrupti magni amet! Autem, voluptate illo velit laboriosam fuga sunt veritatis omnis quaerat eaque mollitia?
+  Cupiditate, nostrum suscipit fugiat iste veritatis velit a et veniam, nesciunt obcaecati dolorum officia recusandae odio voluptatibus quo! Accusantium inventore a eum vel sequi provident totam aperiam. Similique, culpa doloribus?
+  Magni architecto veniam iste doloribus voluptatem dolor provident consectetur exercitationem ratione, error tenetur aspernatur ullam dolore aperiam sunt repudiandae natus ut unde. Nulla blanditiis cupiditate voluptates cumque maxime aspernatur velit?
+  Veritatis eligendi laudantium adipisci repudiandae deserunt. Adipisci cupiditate ipsam maiores dolores eos officia dolore expedita impedit doloremque facilis! Nostrum recusandae, reprehenderit tempora est tenetur dolore officia aliquam totam sequi facere?
+  Amet accusamus magnam saepe explicabo eaque placeat atque illo optio ex quasi ad, sequi maiores? Tempora vel culpa ab quaerat quae neque, vero provident quas beatae inventore quis totam voluptatum.
+  Nulla quibusdam quasi ab, quo corporis vitae rem, itaque, illum exercitationem magnam at laudantium sed officia aspernatur sunt? Sit adipisci assumenda nobis quidem. Ullam consequatur quos id aperiam, hic repellat.
+  Velit voluptas iusto totam vel suscipit! Molestias hic fugit voluptate rerum vero, dolore fugiat aliquam reprehenderit non quasi neque perspiciatis id corrupti atque officiis corporis ratione, laboriosam nobis maiores debitis.
+  Delectus, facilis consectetur. Laudantium illum officia nihil beatae similique culpa, consectetur quis et minima modi nobis at perferendis expedita magnam eveniet doloribus a recusandae soluta dignissimos vero natus, quod earum.
+  Molestiae nostrum, alias culpa libero, fugit, iusto ratione a non asperiores ipsam quidem et nulla? Repudiandae similique placeat cupiditate vel dolorem quos excepturi odio facere deserunt, consectetur quibusdam accusamus est?
+  Enim nam accusantium ea beatae ratione? Corporis doloremque eligendi ipsa eum, molestias mollitia magni, accusantium cum sed, ratione ipsum provident quam ullam nisi eaque quod dignissimos maiores reprehenderit quaerat quos?
+  Expedita illo libero necessitatibus quam minima minus exercitationem omnis odio, esse consectetur, nam consequuntur porro est provident incidunt cupiditate debitis, adipisci rem neque dolore blanditiis! Quia deleniti tempora quod voluptate.
+  Nihil ipsum tempore error hic, maxime quo! Voluptate, expedita sit. Sapiente, itaque voluptates tempore saepe porro qui, autem earum blanditiis exercitationem sit molestias magnam impedit doloremque soluta corrupti est dicta.
+  Totam, voluptatem. Officia, reiciendis doloribus possimus amet ea et recusandae maxime tempore asperiores. Libero fuga voluptates debitis beatae reprehenderit ab incidunt, molestias, totam, fugiat assumenda minima earum itaque. Laudantium, animi?
+  Aperiam, vitae sapiente error quia explicabo, ipsa numquam fugit qui consequuntur delectus maxime maiores inventore culpa et recusandae eaque placeat aliquam eum saepe, nesciunt labore porro aspernatur. Maiores, adipisci esse.
+  Obcaecati itaque est ducimus veniam rem ipsa quas quaerat. Rerum similique ea architecto repudiandae debitis corrupti cum magni blanditiis at qui adipisci, officiis voluptate alias quas minus. Error, nam asperiores!
+  Consectetur quod, deserunt temporibus libero similique totam pariatur, aperiam facilis harum, veniam cumque! Eum aperiam nesciunt laudantium repellendus rem porro? Voluptates magni, mollitia quo quod ex incidunt ipsam corporis iste?
+  Autem architecto animi odit dolorum, adipisci necessitatibus eaque! Cumque, alias, totam reprehenderit perspiciatis iusto esse minus quis et laboriosam, nihil consequatur quae ea vel optio nostrum laudantium quos quasi eos.
+  Ut sapiente, quasi impedit debitis hic pariatur ab omnis id sit beatae eaque tempora veritatis exercitationem eum error ducimus incidunt nostrum ipsa. Vero non sint eaque eos tempore doloribus pariatur.
+  Obcaecati dolore unde quis itaque cumque minus sunt, molestias quidem totam minima architecto impedit et odio explicabo sapiente maxime dolorum quas perspiciatis vero, veniam culpa a quaerat? Fugiat, similique! Quae.
+  Pariatur laborum ex deleniti! Cumque eveniet provident officiis ratione numquam, ipsa recusandae quod voluptatibus laudantium, tempore dolorem consequatur tenetur? Exercitationem neque totam perspiciatis facere placeat aspernatur hic quaerat corrupti sunt.</p>
+  <h4 id="scrollspyHeading2">Second heading</h4>
+  <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Culpa numquam officiis quam neque accusamus. Fuga quaerat reprehenderit temporibus laboriosam incidunt fugiat tempore ipsa, natus quis culpa, amet sed cupiditate dignissimos?</p>
+  <h4 id="scrollspyHeading3">Third heading</h4>
+  <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aut qui earum vitae corrupti debitis, consequuntur quo error in sit tempora corporis praesentium minus voluptates pariatur? Adipisci exercitationem soluta a animi.</p>
+  <h4 id="scrollspyHeading4">Fourth heading</h4>
+  <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Officia pariatur itaque illum doloribus. Laborum non numquam, magnam, sint recusandae neque, consectetur sed quae repudiandae velit officiis culpa optio delectus provident!</p>
+  <h4 id="scrollspyHeading5">Fifth heading</h4>
+  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur esse unde corrupti ex, neque ab accusamus vitae sequi eius, magnam sapiente numquam corporis laboriosam quos quis reprehenderit amet, provident non!</p>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
